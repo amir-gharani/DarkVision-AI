@@ -12,6 +12,21 @@ xcuserdata/
 *.ipa
 *.dSYM
 *.dSYM.zip
+timeline.xctimeline
+playground.xcworkspace
 
 # Swift
 .swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
